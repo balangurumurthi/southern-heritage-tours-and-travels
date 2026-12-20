@@ -3,6 +3,21 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Southern Heritage Tours &amp; Travels · Tamil Nadu &amp; Kerala</title>
+<meta name="description" content="Temple tours, hill stations and backwater trips across Tamil Nadu and Kerala, with comfortable cars and experienced drivers.">
+<link rel="icon" href="./favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="./assets/favicon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="./assets/icon-192.png">
+<link rel="apple-touch-icon" href="./assets/apple-touch-icon.png">
+<meta name="theme-color" content="#1e3528">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://southernheritagetours.com/">
+<meta property="og:title" content="Southern Heritage Tours &amp; Travels">
+<meta property="og:description" content="Temple tours, hill stations and backwater trips across Tamil Nadu and Kerala.">
+<meta property="og:image" content="https://southernheritagetours.com/assets/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
 <script src="./support.js"></script>
 <meta name="ext-resource-dependency" content="assets/about_a.jpg" data-resource-id="about_a">
 <meta name="ext-resource-dependency" content="assets/about_b.jpg" data-resource-id="about_b">
@@ -73,9 +88,12 @@ input::placeholder{color:#9a9a90}
 <div ref="{{ progRef }}" style="position:fixed;top:0;left:0;right:0;height:2px;background:#c9a45c;transform-origin:0 50%;transform:scaleX(0);z-index:60"></div>
 
 <header style="position:fixed;top:0;left:0;right:0;z-index:50;display:flex;align-items:center;justify-content:space-between;gap:24px;padding:{{ navPad }};background:{{ navBg }};backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);border-bottom:1px solid {{ navLine }};color:{{ navFg }};transition:all .6s ease">
-  <a href="#top" style="display:flex;flex-direction:column;gap:3px;color:inherit">
-    <span style="font-family:'Cormorant Garamond',serif;font-size:27px;font-weight:400;line-height:1">Southern <span style="font-style:italic">Heritage</span></span>
-    <span style="font-family:Cinzel,serif;font-size:9px;letter-spacing:.46em;opacity:.8">TOURS &amp; TRAVELS</span>
+  <a href="#top" style="display:flex;align-items:center;gap:12px;color:inherit">
+    <span style="flex:none;width:48px;height:48px;border-radius:50%;background:#fbf7ef;display:flex;align-items:center;justify-content:center;box-shadow:0 2px 12px rgba(0,0,0,.14)"><img src="./assets/logo-mark.png" alt="Southern Heritage logo" style="width:36px;height:auto;display:block"></span>
+    <span style="display:flex;flex-direction:column;gap:3px">
+      <span style="font-family:'Cormorant Garamond',serif;font-size:27px;font-weight:400;line-height:1">Southern <span style="font-style:italic">Heritage</span></span>
+      <span style="font-family:Cinzel,serif;font-size:9px;letter-spacing:.46em;opacity:.8">TOURS &amp; TRAVELS</span>
+    </span>
   </a>
   <sc-if value="{{ wide }}" hint-placeholder-val="{{ true }}">
     <nav style="display:flex;gap:36px">
@@ -405,7 +423,10 @@ input::placeholder{color:#9a9a90}
 <footer style="background:#1e3528;color:#f7f2e8;padding:clamp(80px,10vw,140px) clamp(20px,5vw,72px) 36px">
   <div style="max-width:1320px;margin:0 auto;display:flex;flex-direction:column;gap:48px">
     <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:32px">
-      <div data-reveal="" style="font-family:'Cormorant Garamond',serif;font-weight:300;font-size:clamp(56px,10vw,170px);line-height:.9;letter-spacing:-.02em">Southern <span style="font-style:italic;color:#e7cf98">Heritage</span></div>
+      <div data-reveal="" style="display:flex;flex-direction:column;gap:28px">
+        <span style="width:84px;height:84px;border-radius:50%;background:#fbf7ef;display:flex;align-items:center;justify-content:center"><img src="./assets/logo-mark.png" alt="Southern Heritage logo" style="width:62px;height:auto;display:block"></span>
+        <div style="font-family:'Cormorant Garamond',serif;font-weight:300;font-size:clamp(56px,10vw,170px);line-height:.9;letter-spacing:-.02em">Southern <span style="font-style:italic;color:#e7cf98">Heritage</span></div>
+      </div>
       <a href="{{ waGeneral }}" target="_blank" rel="noopener" style="background:#c9a45c;color:#1c2620;padding:20px 30px;font-size:11px;font-weight:600;letter-spacing:.24em;text-transform:uppercase" style-hover="background:#f7f2e8;color:#1c2620">Start planning →</a>
     </div>
     <div style="display:flex;flex-wrap:wrap;justify-content:space-between;gap:20px;padding-top:28px;border-top:1px solid rgba(247,242,232,.2);font-size:13px;color:#c9cfc4">
